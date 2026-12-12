@@ -35,7 +35,7 @@
 | golang.org/x/mod/semver | v0.43.0  | [BSD-3-Clause](https://cs.opensource.google/go/x/mod/+/v0.43.0:LICENSE) |
 | golang.org/x/net/html | v0.63.0  | [BSD-3-Clause](https://cs.opensource.google/go/x/net/+/v0.63.0:LICENSE) |
 | golang.org/x/sync | v0.25.0  | [BSD-3-Clause](https://cs.opensource.google/go/x/sync/+/v0.25.0:LICENSE) |
-| golang.org/x/sys | v0.50.0  | [BSD-3-Clause](https://cs.opensource.google/go/x/sys/+/v0.50.0:LICENSE) |
+| golang.org/x/sys | v0.51.0  | [BSD-3-Clause](https://cs.opensource.google/go/x/sys/+/v0.51.0:LICENSE) |
 | golang.org/x/term | v0.48.0  | [BSD-3-Clause](https://cs.opensource.google/go/x/term/+/v0.48.0:LICENSE) |
 | golang.org/x/text | v0.44.0  | [BSD-3-Clause](https://cs.opensource.google/go/x/text/+/v0.44.0:LICENSE) |
 
